@@ -91,4 +91,7 @@ Guimerà, R., & Nunes Amaral, L. A. (2005). Functional cartography of complex me
 Leskovec, J. (2026). Stanford Large Network Dataset Collection. Stanford.Edu. https://snap.stanford.edu/data/
 
 ## 📄 License
-This project is licensed under the MIT License. 
+Copyright (c) 2026 Thalia Evans. All rights reserved.
+
+This repository contains academic projects completed as part of my university coursework. 
+The code is provided solely for portfolio review and educational demonstration. 
